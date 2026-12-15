@@ -2,7 +2,8 @@
 
 End-to-end exploratory data analysis, automated data cleaning pipeline, and executive dashboard built in Python (`pandas`, `matplotlib`, `seaborn`) analysing Q1 transaction data across three supermarket branches.
 
-![Executive Leadership Dashboard](exports/executive_dashboard_20261215_1808.png)
+![Executive Leadership Dashboard](exports/executive_dashboard_20261215_1807.png)
+
 
 ## Key Business Findings
 * **Branch Performance:** **Branch C (Naypyitaw)** leads in total revenue ($110,569) and customer satisfaction (7.07/10), outperforming Yangon ($106,200) and Mandalay ($106,198) through larger average basket sizes.
